@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Speedometer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="hud">
+  <svg viewBox="0 0 430 225">
+    <path id="left" class="arrow" d="M167 5v14l-10-7z"/>
+    <path id="right" class="arrow" d="M263 5v14l10-7z"/>
+    <g id="tach" transform="translate(110 112)"></g>
+    <g id="speedo" transform="translate(320 112)"></g>
+  </svg>
+  <div class="status">
+    <div id="miles">0.0 Miles</div>
+    <div class="row">
+      <span>FUEL</span><i><em id="fuel"></em></i><span id="fuelT" class="pct"></span>
+      <svg id="lights" viewBox="0 0 24 24"><path d="M12 5c11 0 11 14 0 14zM2 8h6M2 12h6M2 16h6"/></svg>
+      <svg id="engine" viewBox="0 0 24 24"><path d="M7 7h8M11 7v3M5 10h11l2 3h2v-2h2v8h-2v-2h-2v2H9l-3-3H5zM5 13H2M2 10v7"/></svg>
+      <svg id="belt" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><path d="M7 22v-8q5-7 10 0v8zM7 20l10-9"/></svg>
+      <span>ENGINE</span><i class="long"><em id="body"></em></i><span id="bodyT" class="pct"></span>
+    </div>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

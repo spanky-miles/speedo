@@ -1,0 +1,26 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: transparent; overflow: hidden; color: #fff; font-family: "Segoe UI", sans-serif; }
+#hud { position: fixed; right: 2vw; bottom: 2vh; width: 430px; display: none; text-shadow: 0 1px 2px #000; }
+#hud > svg { display: block; width: 100%; }
+text { fill: #fff; font-size: 12px; text-anchor: middle; dominant-baseline: middle; }
+.face { fill: rgba(15,15,18,.62); }
+.ring, .tick { fill: none; stroke: #aaa; stroke-width: 1.5; }
+.red { fill: none; stroke: #ff2d55; stroke-width: 3; }
+.zone { opacity: .5; }
+.needle { stroke: #ff2d55; stroke-width: 2.5; stroke-linecap: round; }
+.big { font-size: 30px; font-weight: 300; }
+.unit { font-size: 9px; fill: #bbb; letter-spacing: 1px; }
+.arrow { fill: rgba(255,255,255,.25); }
+.arrow.on { fill: #3dff9a; animation: blink .8s steps(1) infinite; }
+@keyframes blink { 50% { opacity: .2; } }
+.status { text-align: center; font-size: 9px; letter-spacing: .5px; }
+.row { display: flex; align-items: center; justify-content: center; gap: 7px; }
+.row i { width: 82px; height: 3px; background: rgba(255,255,255,.25); }
+.row i.long { width: 82px; }
+.row em { display: block; height: 100%; background: #fff; }
+.pct { width: 28px; text-align: left; }
+.row svg { width: 19px; height: 19px; fill: none; stroke: #888; stroke-width: 2; }
+.row svg.on { stroke: #3dff9a; }
+.row #engine.on { stroke: #ffb020; }
+.row #belt { stroke: #ff2d55; }
+.row #belt.on { stroke: #3dff9a; }
